@@ -1,45 +1,232 @@
-.h1
-{
-  text-align: center;
 
-  font-size: 36px;
-
-  font-family: Libre Baskerville;
-
-  color: #d9d9d9;
-
-  background-color: #437bba;
-
-  border: 2px solid #d9d9d9;
-
-  border-radius: 8px;
-
-  padding: 20px 20px;
-
-  max-width: 2000px;
-
-  margin: 20px auto;
+* {
+    box-sizing: border-box;
 }
 
-.h2
-{
-  font-family: sans-serif;
-
-  font-size: 24px;
-
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: black;
+    font-family: Georgia, "Times New Roman", serif;
 }
 
-img
-{
-  display: left;
-
-  clip-path: circle(50% at 50% 50%);
-
-  margin: 0 auto;
-
-  max-width: 100%;
-
-  height: auto;
-
-  box-align: left; 
+.h1 {
+    background-color: #477fba;
+    height: 140px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
+.h1 h1 {
+    color: #dce6f2;
+    font-family: cursive;
+    font-style: italic;
+    font-weight: normal;
+    font-size: 36px;
+    margin-left: 140px;
+}
+
+.img1 {
+    position: absolute;
+    top: 80px;
+    left: 480px;
+    z-index: 2;
+}
+
+.img1 img {
+    width: 135px !important;
+    height: 135px !important;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Resume, Skills, and Writing Samples */
+.h2 {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: auto auto auto;
+    column-gap: 15px;
+    background-color: white;
+    padding: 25px 20px;
+    min-height: 575px;
+}
+
+/* All Headings in First Section */
+.h2 h2 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+/* Writing Samples Heading */
+.h2 h2:first-of-type {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: center;
+}
+
+/* Resume Heading */
+.h2 h2:nth-of-type(2) {
+    grid-column: 1;
+    grid-row: 1;
+    margin-top: 30px;
+}
+
+/* Skills Heading */
+.h2 h2:nth-of-type(3) {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+/* Writing Samples Link */
+.h2 a:first-of-type {
+    grid-column: 2;
+    grid-row: 2 / 4;
+    border: 3px solid #19439a;
+    padding: 10px;
+    margin: 0 10px;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+}
+
+/* Resume Link */
+.h2 a:nth-of-type(2) {
+    grid-column: 1;
+    grid-row: 2;
+    border: 2px solid #19439a;
+    padding: 8px;
+    margin-right: 5px;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+}
+
+/* Images in First Section */
+.h2 a img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border: 2px solid #19439a;
+    padding: 8px;
+}
+
+/* Link Text */
+.h2 a p {
+    font-size: 16px;
+}
+
+/* Skills List */
+.h2 ul {
+    grid-column: 1;
+    grid-row: 4;
+    border: 2px solid #19439a;
+    padding: 15px 15px 15px 30px;
+    line-height: 1.8;
+}
+
+/* Academic Experiences Main Heading */
+body > h1 {
+    background-color: #19439a;
+    color: #e2e7f0;
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    text-align: center;
+    border-radius: 12px;
+    padding: 18px;
+    width: 55%;
+    margin: 30px auto;
+}
+
+/* Academic Experience Subheadings */
+body > h2 {
+    background-color: #d8d8d8;
+    color: #19439a;
+    border-radius: 35px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: normal;
+    padding: 10px;
+    width: 45%;
+    margin: 25px 0 15px 3%;
+}
+
+/* Academic Experience Paragraphs */
+body > p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 80%;
+    margin: 20px auto 40px;
+}
+
+/* Contact Information */
+h3 {
+    background-color: #19439a;
+    color: #e2e7f0;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    font-size: 18px;
+}
+
+h3 + p {
+    background-color: #19439a;
+    color: #e2e7f0;
+    text-align: center;
+    padding: 0 15px 20px;
+    margin: 0;
+}
+
+/* Adjustments for Smaller Screens */
+@media screen and (max-width: 650px) {
+
+    .h1 h1 {
+        font-size: 27px;
+        margin-left: 100px;
+    }
+
+    .img1 {
+        left: 15px;
+        top: 65px;
+    }
+
+    .img1 img {
+        width: 100px !important;
+        height: 100px !important;
+    }
+
+    .h2 {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .h2 h2 {
+        text-align: center;
+    }
+
+    .h2 a {
+        margin: 10px 0;
+    }
+
+    .h2 a img {
+        max-width: 100%;
+    }
+
+    body > h1 {
+        width: 85%;
+    }
+
+    body > h2 {
+        width: 85%;
+    }
+
+    body > p {
+        max-width: 90%;
+    }
+}
+
+
